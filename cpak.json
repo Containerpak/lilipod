@@ -4,7 +4,7 @@
   "name": "lilipod",
   "description": "Lilipod is a simple container manager, able to download, unpack and use OCI images from various container registries.",
   "version": "0.0.1",
-  "image": "ghcr.io/containerpak/lilipod@sha256:7b59049eabc5b037497535c7ec96dbfa90cb6d5fa6d63137c849ef41e9e38a46",
+  "image": "ghcr.io/containerpak/lilipod@sha256:4b8d94fd19a02b8ff0fd00320bee5abb6bed9527550533cd6a0dd2a2b2f8bcae",
   "binaries": [
     "/usr/bin/lilipod"
   ],
